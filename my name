@@ -1,0 +1,11 @@
+class main{
+public Static void main(String[]args){
+int a= 10;
+if(a%2==0){
+  System.out.print("the no is even");
+  }
+  else{
+  System.out.print("the no is odd");
+  }
+  }
+  }
